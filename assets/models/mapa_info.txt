@@ -1,0 +1,14 @@
+SEED=42
+MAP_SIZE=220.0
+WATER_LEVEL_Y=0.00
+SPAWN_RAYLIB=0.00,6.11,-25.50
+HOUSES=6
+TREES=220
+BUSHES=90
+ROCKS=85
+HOUSE_0=-25.71,4.41,-31.85,50.7,Wall_Cream,Roof_Terracotta
+HOUSE_1=-9.94,4.41,-37.81,49.5,Wall_Beige,Roof_Slate
+HOUSE_2=12.62,4.35,-33.23,6.6,Wood,Roof_Brown
+HOUSE_3=26.83,4.51,-29.63,-36.0,Wall_Sage,Roof_Slate
+HOUSE_4=-16.14,5.26,-47.80,44.9,Wall_Cream,Roof_Brown
+HOUSE_5=15.65,4.62,-50.46,6.6,Wood,Roof_Terracotta
